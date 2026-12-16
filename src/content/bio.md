@@ -1,29 +1,26 @@
 ---
 name: "Pierre-François Massiani"
 avatar: "avatar.jpg"
-shortBio: "Mines Paris engineer\n Computer science Ph.D. "
-institution: "RWTH Aachen"
+shortBio: "Machine learning scientist (PhD)\n Mines Paris engineer"
+institution: "PhD, RWTH Aachen"
 location: "Paris, France"
 ---
 
-I am a mathematical engineer of Mines Paris and a Ph.D. in computer science.
-My doctoral work studies how to merge statistical guarantees and learning methods, with an emphasis on online guarantees and monitoring.
+I am a machine learning scientist (PhD, RWTH Aachen) and a Mines Paris engineer, specializing in time-series and dynamical-system data.
+My doctoral work developed statistical methods to test, classify and monitor such data, at the interface of learning theory and statistics (NeurIPS, ICML).
 
 ## My Life
 
 Raised in Corsica, I followed the classical path of French pupils interested in maths and did preparatory classes (MPSI-MP*) in the Lycée Saint Louis, in Paris.
 I later studied mathematical engineering at the École des Mines de Paris, and completed a master's in machine learning at Paris-Dauphine in parallel to the last year.
-I then joined <a href='https://www.dsme.rwth-aachen.de/cms/~ibtrg/dsme/?lidx=1'>Prof. Trimpe's group</a> for my Ph.D., wherefrom I recently graduated.
+I then joined <a href='https://www.dsme.rwth-aachen.de/cms/~ibtrg/dsme/?lidx=1'>Prof. Trimpe's group</a> for my Ph.D., where I defended my PhD in September 2026.
 
 ## Current Work
 
-While my Ph.D. focused mainly on theory and statistics, I am now intensively learning about LLMs and large scale inference.
-My goal is to understand how this (now) ubiquitous technology works in details, and how my skills in anytime-valid statistics can help improve it; e.g., by monitoring it at deployment or smart benchmarking.
-I am also strongly interested not only in developing language models, but also in applying AI methods to challenging and/or socially relevant problems, such as medical applications.
+I am now applying this expertise to time-series foundation models.
+In an ongoing project, I am benchmarking state-of-the-art time-series foundation models on day-ahead probabilistic forecasting of French regional electricity demand, against statistical and gradient-boosting baselines, with a statistically rigorous evaluation and an LLM agent that queries the forecasting models.
 
-Concretely, I am now following <a href='https://cs336.stanford.edu/'>Stanford's CS336 course, "Language Modeling from Scratch"</a>, which aims at providing a comprehensive understanding of language models by developing one from scratch.
-I am also studying <a href='https://huggingface.co/spaces/nanotron/ultrascale-playbook'>"The Ultra Scale Playbook: Training LLMs on GPU Clusters", by Tazi et al., 2025</a>, to get familiar with challenges of scaling up.
-I will post regular updates on these topics on this website as I am progressing through the materials.
+In parallel, I am building hands-on experience with large models: I am following <a href='https://cs336.stanford.edu/'>Stanford's CS336, "Language Modeling from Scratch"</a>, in which I implemented and trained a Transformer language model from scratch, and studying <a href='https://huggingface.co/spaces/nanotron/ultrascale-playbook'>The Ultra-Scale Playbook</a> on training at scale.
 
 ## Hobbies
 
